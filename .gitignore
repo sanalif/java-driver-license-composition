@@ -1,0 +1,6 @@
+
+
+# Generated files and local settings
+*.class
+/bin/
+/out/
